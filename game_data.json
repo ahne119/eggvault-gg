@@ -1,12 +1,12 @@
 {
   "stats": {
     "name": "Steal An Egg",
-    "playing": 833251,
-    "visits": 12069689775,
-    "favorites": 10433621,
+    "playing": 1371468,
+    "visits": 12104982765,
+    "favorites": 10458398,
     "updated": "2026-11-28T03:34:41.907Z",
-    "fetched_at": "2026-11-28 04:50 UTC",
-    "icon_url": "https://tr.rbxcdn.com/180DAY-2e98f8876509bb7dadc1102dbce8f355/512/512/Image/Png/noFilter"
+    "fetched_at": "2026-11-28 13:51 UTC",
+    "icon_url": "https://tr.rbxcdn.com/180DAY-de74c78ca58e74c7a2abfa1407960e42/512/512/Image/Png/noFilter"
   },
   "history": [
     {
@@ -88,9 +88,13 @@
     {
       "time": "2026-11-28 04:50 UTC",
       "playing": 833251
+    },
+    {
+      "time": "2026-11-28 13:51 UTC",
+      "playing": 1371468
     }
   ],
-  "pets_updated_ts": 1795821104,
+  "pets_updated_ts": 1795873914,
   "pets_count": 260,
   "pets": [
     {
