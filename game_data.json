@@ -1,18 +1,14 @@
 {
   "stats": {
     "name": "Steal An Egg",
-    "playing": 921531,
-    "visits": 13215885606,
-    "favorites": 11061791,
-    "updated": "2026-12-14T01:39:52.172Z",
-    "fetched_at": "2026-12-14 13:42 UTC",
+    "playing": 724895,
+    "visits": 13261925489,
+    "favorites": 11084266,
+    "updated": "2026-12-14T22:31:53.589Z",
+    "fetched_at": "2026-12-15 11:08 UTC",
     "icon_url": "https://tr.rbxcdn.com/180DAY-c8eba3f48a5c9434e9f4496871f6445b/512/512/Image/Png/noFilter"
   },
   "history": [
-    {
-      "time": "2026-11-23 10:24 UTC",
-      "playing": 746056
-    },
     {
       "time": "2026-11-23 22:09 UTC",
       "playing": 421804
@@ -200,10 +196,14 @@
     {
       "time": "2026-12-14 13:42 UTC",
       "playing": 921531
+    },
+    {
+      "time": "2026-12-15 11:08 UTC",
+      "playing": 724895
     }
   ],
-  "pets_updated_ts": 1797255742,
-  "pets_count": 260,
+  "pets_updated_ts": 1797332928,
+  "pets_count": 303,
   "pets": [
     {
       "id": 1,
@@ -548,6 +548,17 @@
     },
     {
       "id": 32,
+      "name": "Thunderwool",
+      "rarity": "Epic",
+      "biome": "Stormlands",
+      "image_file": "Thunderwool.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/42/Thunderwool.webp/revision/latest/scale-to-width-down/220?cb=20261124065050",
+      "income_str": "$1.3K/s",
+      "baseIncome": 1300.0,
+      "slug": "thunderwool"
+    },
+    {
+      "id": 33,
       "name": "Light Dove",
       "rarity": "Legendary",
       "biome": "Angels & Demons",
@@ -558,7 +569,7 @@
       "slug": "light-dove"
     },
     {
-      "id": 33,
+      "id": 34,
       "name": "Flame Sprite",
       "rarity": "Legendary",
       "biome": "Angels & Demons",
@@ -569,7 +580,7 @@
       "slug": "flame-sprite"
     },
     {
-      "id": 34,
+      "id": 35,
       "name": "Brr Brr Patapim",
       "rarity": "Legendary",
       "biome": "Forest",
@@ -580,7 +591,7 @@
       "slug": "brr-brr-patapim"
     },
     {
-      "id": 35,
+      "id": 36,
       "name": "Axolotl",
       "rarity": "Legendary",
       "biome": "Lake",
@@ -591,7 +602,7 @@
       "slug": "axolotl"
     },
     {
-      "id": 36,
+      "id": 37,
       "name": "Snake",
       "rarity": "Legendary",
       "biome": "Desert",
@@ -602,7 +613,7 @@
       "slug": "snake"
     },
     {
-      "id": 37,
+      "id": 38,
       "name": "Gorilla",
       "rarity": "Legendary",
       "biome": "Jungle",
@@ -613,7 +624,7 @@
       "slug": "gorilla"
     },
     {
-      "id": 38,
+      "id": 39,
       "name": "Orangutini Ananassini",
       "rarity": "Legendary",
       "biome": "Jungle",
@@ -624,7 +635,7 @@
       "slug": "orangutini-ananassini"
     },
     {
-      "id": 39,
+      "id": 40,
       "name": "Polar Bear",
       "rarity": "Legendary",
       "biome": "Snow",
@@ -635,7 +646,7 @@
       "slug": "polar-bear"
     },
     {
-      "id": 40,
+      "id": 41,
       "name": "Flaming Bull",
       "rarity": "Legendary",
       "biome": "Volcano",
@@ -646,7 +657,7 @@
       "slug": "flaming-bull"
     },
     {
-      "id": 41,
+      "id": 42,
       "name": "Lava Iguana",
       "rarity": "Legendary",
       "biome": "Volcano",
@@ -657,7 +668,7 @@
       "slug": "lava-iguana"
     },
     {
-      "id": 42,
+      "id": 43,
       "name": "Rift Eye",
       "rarity": "Legendary",
       "biome": "Rift",
@@ -668,7 +679,7 @@
       "slug": "rift-eye"
     },
     {
-      "id": 43,
+      "id": 44,
       "name": "Shark",
       "rarity": "Legendary",
       "biome": "Abyss Ocean",
@@ -679,7 +690,7 @@
       "slug": "shark"
     },
     {
-      "id": 44,
+      "id": 45,
       "name": "Spike",
       "rarity": "Legendary",
       "biome": "Luminous Egg",
@@ -690,7 +701,7 @@
       "slug": "spike"
     },
     {
-      "id": 45,
+      "id": 46,
       "name": "Pterodactyl",
       "rarity": "Legendary",
       "biome": "Prehistoric",
@@ -701,7 +712,7 @@
       "slug": "pterodactyl"
     },
     {
-      "id": 46,
+      "id": 47,
       "name": "Cosmic Gecko",
       "rarity": "Legendary",
       "biome": "Cosmic",
@@ -712,7 +723,7 @@
       "slug": "cosmic-gecko"
     },
     {
-      "id": 47,
+      "id": 48,
       "name": "Void Angler",
       "rarity": "Legendary",
       "biome": "Rift",
@@ -723,7 +734,7 @@
       "slug": "void-angler"
     },
     {
-      "id": 48,
+      "id": 49,
       "name": "Salamander",
       "rarity": "Legendary",
       "biome": "Cherry Blossom",
@@ -734,7 +745,7 @@
       "slug": "salamander"
     },
     {
-      "id": 49,
+      "id": 50,
       "name": "Spideron",
       "rarity": "Legendary",
       "biome": "Titan Temple",
@@ -745,7 +756,7 @@
       "slug": "spideron"
     },
     {
-      "id": 50,
+      "id": 51,
       "name": "Crustacia",
       "rarity": "Legendary",
       "biome": "Titan Temple",
@@ -756,7 +767,7 @@
       "slug": "crustacia"
     },
     {
-      "id": 51,
+      "id": 52,
       "name": "Glyptodon",
       "rarity": "Legendary",
       "biome": "Extinction Egg",
@@ -767,7 +778,7 @@
       "slug": "glyptodon"
     },
     {
-      "id": 52,
+      "id": 53,
       "name": "Eye Bat 021",
       "rarity": "Legendary",
       "biome": "Event",
@@ -778,18 +789,18 @@
       "slug": "eye-bat-021"
     },
     {
-      "id": 53,
+      "id": 54,
       "name": "Prism Gecko",
       "rarity": "Legendary",
       "biome": "Enchanted Forest",
-      "image_file": "PrismGecko.png",
-      "image_url": "",
+      "image_file": "PrismGecko.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/a/a9/PrismGecko.webp/revision/latest/scale-to-width-down/220?cb=20261023113755",
       "income_str": "$350K/s",
       "baseIncome": 350000.0,
       "slug": "prism-gecko"
     },
     {
-      "id": 54,
+      "id": 55,
       "name": "Candy Corn",
       "rarity": "Legendary",
       "biome": "Halloween Dimension",
@@ -800,7 +811,7 @@
       "slug": "candy-corn"
     },
     {
-      "id": 55,
+      "id": 56,
       "name": "Pumpkin Fiend",
       "rarity": "Legendary",
       "biome": "Halloween Dimension",
@@ -811,7 +822,7 @@
       "slug": "pumpkin-fiend"
     },
     {
-      "id": 56,
+      "id": 57,
       "name": "Jesterpop",
       "rarity": "Legendary",
       "biome": "Halloween Dimension",
@@ -822,7 +833,7 @@
       "slug": "jesterpop"
     },
     {
-      "id": 57,
+      "id": 58,
       "name": "Hooded Gerbil",
       "rarity": "Legendary",
       "biome": "Halloween Dimension",
@@ -833,7 +844,7 @@
       "slug": "hooded-gerbil"
     },
     {
-      "id": 58,
+      "id": 59,
       "name": "Mimic Chest",
       "rarity": "Legendary",
       "biome": "Halloween Dimension",
@@ -844,7 +855,7 @@
       "slug": "mimic-chest"
     },
     {
-      "id": 59,
+      "id": 60,
       "name": "Race Seahorse",
       "rarity": "Legendary",
       "biome": "Unknown",
@@ -855,7 +866,7 @@
       "slug": "race-seahorse"
     },
     {
-      "id": 60,
+      "id": 61,
       "name": "Coffin Crawler",
       "rarity": "Legendary",
       "biome": "Unknown",
@@ -866,7 +877,84 @@
       "slug": "coffin-crawler"
     },
     {
-      "id": 61,
+      "id": 62,
+      "name": "Spark Pug",
+      "rarity": "Legendary",
+      "biome": "Stormlands",
+      "image_file": "Spark Pug.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c1/Spark_Pug.webp/revision/latest/scale-to-width-down/220?cb=20261124065122",
+      "income_str": "$26K/s",
+      "baseIncome": 26000.0,
+      "slug": "spark-pug"
+    },
+    {
+      "id": 63,
+      "name": "Flurry Hare",
+      "rarity": "Legendary",
+      "biome": "Tundra",
+      "image_file": "Flurry Hare.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/f/f1/Flurry_Hare.webp/revision/latest/scale-to-width-down/220?cb=20261129091611",
+      "income_str": "$700K/s",
+      "baseIncome": 700000.0,
+      "slug": "flurry-hare"
+    },
+    {
+      "id": 64,
+      "name": "Executive Raccoon",
+      "rarity": "Legendary",
+      "biome": "Unknown",
+      "image_file": "Executive Raccoon.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c3/Executive_Raccoon.webp/revision/latest/scale-to-width-down/220?cb=20261124084329",
+      "income_str": "$3.5M/s",
+      "baseIncome": 3500000.0,
+      "slug": "executive-raccoon"
+    },
+    {
+      "id": 65,
+      "name": "Sproutling",
+      "rarity": "Legendary",
+      "biome": "Unknown",
+      "image_file": "Sproutling.png",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/96/Sproutling.png/revision/latest/scale-to-width-down/220?cb=20261124132246",
+      "income_str": "$0/s",
+      "baseIncome": 0.0,
+      "slug": "sproutling"
+    },
+    {
+      "id": 66,
+      "name": "Bloomfin",
+      "rarity": "Legendary",
+      "biome": "Alien Planet",
+      "image_file": "Bloomfin.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/01/Bloomfin.webp/revision/latest/scale-to-width-down/220?cb=20261113130703",
+      "income_str": "$550K/s",
+      "baseIncome": 550000.0,
+      "slug": "bloomfin"
+    },
+    {
+      "id": 67,
+      "name": "Nimbus",
+      "rarity": "Legendary",
+      "biome": "Stormy Egg",
+      "image_file": "Nimbus.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/05/Nimbus.webp/revision/latest?cb=20261124070728",
+      "income_str": "$35K/s",
+      "baseIncome": 35000.0,
+      "slug": "nimbus"
+    },
+    {
+      "id": 68,
+      "name": "Stormstring",
+      "rarity": "Legendary",
+      "biome": "Stormy Egg",
+      "image_file": "Stormstring.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/e/ea/Stormstring.webp/revision/latest?cb=20261124070510",
+      "income_str": "$22.5K/s",
+      "baseIncome": 22500.0,
+      "slug": "stormstring"
+    },
+    {
+      "id": 69,
       "name": "Sand Spider",
       "rarity": "Mythic",
       "biome": "Desert",
@@ -877,7 +965,7 @@
       "slug": "sand-spider"
     },
     {
-      "id": 62,
+      "id": 70,
       "name": "Scorpion",
       "rarity": "Mythic",
       "biome": "Desert",
@@ -888,7 +976,7 @@
       "slug": "scorpion"
     },
     {
-      "id": 63,
+      "id": 71,
       "name": "Spider",
       "rarity": "Mythic",
       "biome": "Jungle",
@@ -899,7 +987,7 @@
       "slug": "spider"
     },
     {
-      "id": 64,
+      "id": 72,
       "name": "Tiger",
       "rarity": "Mythic",
       "biome": "Jungle",
@@ -910,7 +998,7 @@
       "slug": "tiger"
     },
     {
-      "id": 65,
+      "id": 73,
       "name": "Sabertooth Tiger",
       "rarity": "Mythic",
       "biome": "Snow",
@@ -921,7 +1009,7 @@
       "slug": "sabertooth-tiger"
     },
     {
-      "id": 66,
+      "id": 74,
       "name": "Mammoth",
       "rarity": "Mythic",
       "biome": "Snow",
@@ -932,7 +1020,7 @@
       "slug": "mammoth"
     },
     {
-      "id": 67,
+      "id": 75,
       "name": "Voidmaw",
       "rarity": "Mythic",
       "biome": "Rift",
@@ -943,7 +1031,7 @@
       "slug": "voidmaw"
     },
     {
-      "id": 68,
+      "id": 76,
       "name": "Chillin Chilli",
       "rarity": "Mythic",
       "biome": "Volcano",
@@ -954,7 +1042,7 @@
       "slug": "chillin-chilli"
     },
     {
-      "id": 69,
+      "id": 77,
       "name": "Spirit Manta",
       "rarity": "Mythic",
       "biome": "Luminous Egg",
@@ -965,7 +1053,7 @@
       "slug": "spirit-manta"
     },
     {
-      "id": 70,
+      "id": 78,
       "name": "Orca",
       "rarity": "Mythic",
       "biome": "Abyss Ocean",
@@ -976,7 +1064,7 @@
       "slug": "orca"
     },
     {
-      "id": 71,
+      "id": 79,
       "name": "Ankylosaurus",
       "rarity": "Mythic",
       "biome": "Prehistoric",
@@ -987,7 +1075,7 @@
       "slug": "ankylosaurus"
     },
     {
-      "id": 72,
+      "id": 80,
       "name": "Cosmic Gorilla",
       "rarity": "Mythic",
       "biome": "Cosmic",
@@ -998,7 +1086,7 @@
       "slug": "cosmic-gorilla"
     },
     {
-      "id": 73,
+      "id": 81,
       "name": "Riftwing",
       "rarity": "Mythic",
       "biome": "Rift",
@@ -1009,7 +1097,7 @@
       "slug": "riftwing"
     },
     {
-      "id": 74,
+      "id": 82,
       "name": "Red Panda",
       "rarity": "Mythic",
       "biome": "Cherry Blossom",
@@ -1020,7 +1108,7 @@
       "slug": "red-panda"
     },
     {
-      "id": 75,
+      "id": 83,
       "name": "Shardling",
       "rarity": "Mythic",
       "biome": "Rift",
@@ -1031,7 +1119,7 @@
       "slug": "shardling"
     },
     {
-      "id": 76,
+      "id": 84,
       "name": "Bladehide",
       "rarity": "Mythic",
       "biome": "Titan Temple",
@@ -1042,7 +1130,7 @@
       "slug": "bladehide"
     },
     {
-      "id": 77,
+      "id": 85,
       "name": "Winged Lamb",
       "rarity": "Mythic",
       "biome": "Angels & Demons",
@@ -1053,7 +1141,7 @@
       "slug": "winged-lamb"
     },
     {
-      "id": 78,
+      "id": 86,
       "name": "Toro",
       "rarity": "Mythic",
       "biome": "Angels & Demons",
@@ -1064,7 +1152,7 @@
       "slug": "toro"
     },
     {
-      "id": 79,
+      "id": 87,
       "name": "Terrorbird",
       "rarity": "Mythic",
       "biome": "Skeletal Egg",
@@ -1075,7 +1163,7 @@
       "slug": "terrorbird"
     },
     {
-      "id": 80,
+      "id": 88,
       "name": "Toxic Rat",
       "rarity": "Mythic",
       "biome": "Biohazard Egg",
@@ -1086,7 +1174,7 @@
       "slug": "toxic-rat"
     },
     {
-      "id": 81,
+      "id": 89,
       "name": "Wheel Hamster",
       "rarity": "Mythic",
       "biome": "Experimental Egg",
@@ -1097,7 +1185,7 @@
       "slug": "wheel-hamster"
     },
     {
-      "id": 82,
+      "id": 90,
       "name": "Frogfly",
       "rarity": "Mythic",
       "biome": "Unstable Egg",
@@ -1108,7 +1196,7 @@
       "slug": "frogfly"
     },
     {
-      "id": 83,
+      "id": 91,
       "name": "Citadel Snail 007",
       "rarity": "Mythic",
       "biome": "Event",
@@ -1119,106 +1207,172 @@
       "slug": "citadel-snail-007"
     },
     {
-      "id": 84,
+      "id": 92,
       "name": "Petal Beetle",
       "rarity": "Mythic",
       "biome": "Enchanted Forest",
-      "image_file": "Petal Beetle.png",
-      "image_url": "",
+      "image_file": "Petal Beetle.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/8/8a/Petal_Beetle.webp/revision/latest/scale-to-width-down/220?cb=20261021054348",
       "income_str": "$1.2M/s",
       "baseIncome": 1200000.0,
       "slug": "petal-beetle"
     },
     {
-      "id": 85,
+      "id": 93,
       "name": "Enchanted Bluejay",
       "rarity": "Mythic",
       "biome": "Enchanted Forest",
-      "image_file": "Enchanted Bluejay.png",
-      "image_url": "",
+      "image_file": "Enchanted Bluejay.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/cb/Enchanted_Bluejay.webp/revision/latest?cb=20261017110647",
       "income_str": "$2.5M/s",
       "baseIncome": 2500000.0,
       "slug": "enchanted-bluejay"
     },
     {
-      "id": 86,
+      "id": 94,
       "name": "Hollow Bat",
       "rarity": "Mythic",
       "biome": "Halloween Dimension",
-      "image_file": "Hollow Bat.png",
-      "image_url": "",
+      "image_file": "Hollow Bat.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/06/Hollow_Bat.webp/revision/latest/scale-to-width-down/220?cb=20261022060503",
       "income_str": "$80K/s",
       "baseIncome": 80000.0,
       "slug": "hollow-bat"
     },
     {
-      "id": 87,
+      "id": 95,
       "name": "Candlefang",
       "rarity": "Mythic",
       "biome": "Halloween Dimension",
-      "image_file": "Candlefang.png",
-      "image_url": "",
+      "image_file": "Candlefang.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/cd/Candlefang.webp/revision/latest/scale-to-width-down/220?cb=20261022055644",
       "income_str": "$225K/s",
       "baseIncome": 225000.0,
       "slug": "candlefang"
     },
     {
-      "id": 88,
+      "id": 96,
       "name": "Toadstool",
       "rarity": "Mythic",
       "biome": "Halloween Dimension",
-      "image_file": "Toadstool.png",
-      "image_url": "",
+      "image_file": "Toadstool.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/6/65/Toadstool.webp/revision/latest/scale-to-width-down/220?cb=20261022062337",
       "income_str": "$1.6M/s",
       "baseIncome": 1600000.0,
       "slug": "toadstool"
     },
     {
-      "id": 89,
+      "id": 97,
       "name": "Night Fang",
       "rarity": "Mythic",
       "biome": "Halloween Dimension",
-      "image_file": "Night Fang.png",
-      "image_url": "",
+      "image_file": "Night Fang.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c0/Night_Fang.webp/revision/latest?cb=20261022061151",
       "income_str": "$160K/s",
       "baseIncome": 160000.0,
       "slug": "night-fang"
     },
     {
-      "id": 90,
+      "id": 98,
       "name": "Crowshade",
       "rarity": "Mythic",
       "biome": "Halloween Dimension",
-      "image_file": "Crowshade.png",
-      "image_url": "",
+      "image_file": "Crowshade.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/3e/Crowshade.webp/revision/latest/scale-to-width-down/220?cb=20261022055846",
       "income_str": "$4.5M/s",
       "baseIncome": 4500000.0,
       "slug": "crowshade"
     },
     {
-      "id": 91,
+      "id": 99,
       "name": "Race Lizard",
       "rarity": "Mythic",
       "biome": "Unknown",
-      "image_file": "Race Lizard.png",
-      "image_url": "",
+      "image_file": "Race Lizard.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/9c/Race_Lizard.webp/revision/latest/scale-to-width-down/220?cb=20261017111930",
       "income_str": "$800K/s",
       "baseIncome": 800000.0,
       "slug": "race-lizard"
     },
     {
-      "id": 92,
+      "id": 100,
       "name": "Bell Scream",
       "rarity": "Mythic",
       "biome": "Unknown",
-      "image_file": "Bell Scream.png",
-      "image_url": "",
+      "image_file": "Bell Scream.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/7/7a/Bell_Scream.webp/revision/latest?cb=20261124072432",
       "income_str": "$1M/s",
       "baseIncome": 1000000.0,
       "slug": "bell-scream"
     },
     {
-      "id": 93,
+      "id": 101,
+      "name": "Volt Giraffe",
+      "rarity": "Mythic",
+      "biome": "Stormlands",
+      "image_file": "Volt Giraffe.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/17/Volt_Giraffe.webp/revision/latest/scale-to-width-down/220?cb=20261124065154",
+      "income_str": "$150K/s",
+      "baseIncome": 150000.0,
+      "slug": "volt-giraffe"
+    },
+    {
+      "id": 102,
+      "name": "Frostwing Owl",
+      "rarity": "Mythic",
+      "biome": "Tundra",
+      "image_file": "Frostwing Owl.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c7/Frostwing_Owl.webp/revision/latest/scale-to-width-down/220?cb=20261129091548",
+      "income_str": "$2.5M/s",
+      "baseIncome": 2500000.0,
+      "slug": "frostwing-owl"
+    },
+    {
+      "id": 103,
+      "name": "Tundra Ox",
+      "rarity": "Mythic",
+      "biome": "Tundra",
+      "image_file": "Tundra Ox.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/f/fb/Tundra_Ox.webp/revision/latest/scale-to-width-down/220?cb=20261129091450",
+      "income_str": "$5M/s",
+      "baseIncome": 5000000.0,
+      "slug": "tundra-ox"
+    },
+    {
+      "id": 104,
+      "name": "Bloomspire",
+      "rarity": "Mythic",
+      "biome": "Alien Planet",
+      "image_file": "Bloomspire.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/02/Bloomspire.webp/revision/latest/scale-to-width-down/220?cb=20261113130851",
+      "income_str": "$4M/s",
+      "baseIncome": 4000000.0,
+      "slug": "bloomspire"
+    },
+    {
+      "id": 105,
+      "name": "Sparkfield",
+      "rarity": "Mythic",
+      "biome": "Stormy Egg",
+      "image_file": "Sparkfield.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d4/Sparkfield.webp/revision/latest?cb=20261124071740",
+      "income_str": "$160K/s",
+      "baseIncome": 160000.0,
+      "slug": "sparkfield"
+    },
+    {
+      "id": 106,
+      "name": "Vexlet",
+      "rarity": "Mythic",
+      "biome": "Alien Planet",
+      "image_file": "Vexlet.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/4f/Vexlet.webp/revision/latest/scale-to-width-down/220?cb=20261113130829",
+      "income_str": "$2M/s",
+      "baseIncome": 2000000.0,
+      "slug": "vexlet"
+    },
+    {
+      "id": 107,
       "name": "Nibbles 013",
       "rarity": "Cosmic",
       "biome": "Event",
@@ -1229,7 +1383,7 @@
       "slug": "nibbles-013"
     },
     {
-      "id": 94,
+      "id": 108,
       "name": "Leviathan",
       "rarity": "Cosmic",
       "biome": "Lake",
@@ -1240,7 +1394,7 @@
       "slug": "leviathan"
     },
     {
-      "id": 95,
+      "id": 109,
       "name": "Royal Sphinx",
       "rarity": "Cosmic",
       "biome": "Desert",
@@ -1251,7 +1405,7 @@
       "slug": "royal-sphinx"
     },
     {
-      "id": 96,
+      "id": 110,
       "name": "King Mammoth",
       "rarity": "Cosmic",
       "biome": "Snow",
@@ -1262,7 +1416,7 @@
       "slug": "king-mammoth"
     },
     {
-      "id": 97,
+      "id": 111,
       "name": "Ventinal",
       "rarity": "Cosmic",
       "biome": "Rift",
@@ -1273,7 +1427,7 @@
       "slug": "ventinal"
     },
     {
-      "id": 98,
+      "id": 112,
       "name": "Whale Shark",
       "rarity": "Cosmic",
       "biome": "Abyss Ocean",
@@ -1284,7 +1438,7 @@
       "slug": "whale-shark"
     },
     {
-      "id": 99,
+      "id": 113,
       "name": "Beluga Whale",
       "rarity": "Cosmic",
       "biome": "Abyss Ocean",
@@ -1295,7 +1449,7 @@
       "slug": "beluga-whale"
     },
     {
-      "id": 100,
+      "id": 114,
       "name": "Triceratops",
       "rarity": "Cosmic",
       "biome": "Prehistoric",
@@ -1306,7 +1460,7 @@
       "slug": "triceratops"
     },
     {
-      "id": 101,
+      "id": 115,
       "name": "Bronto",
       "rarity": "Cosmic",
       "biome": "Prehistoric",
@@ -1317,7 +1471,7 @@
       "slug": "bronto"
     },
     {
-      "id": 102,
+      "id": 116,
       "name": "Dreadclaw",
       "rarity": "Cosmic",
       "biome": "Rift",
@@ -1328,7 +1482,7 @@
       "slug": "dreadclaw"
     },
     {
-      "id": 103,
+      "id": 117,
       "name": "La Vacca Saturno Saturnita",
       "rarity": "Cosmic",
       "biome": "Cosmic",
@@ -1339,7 +1493,7 @@
       "slug": "la-vacca-saturno-saturnita"
     },
     {
-      "id": 104,
+      "id": 118,
       "name": "Abyss Shark",
       "rarity": "Cosmic",
       "biome": "Luminous Egg",
@@ -1350,7 +1504,7 @@
       "slug": "abyss-shark"
     },
     {
-      "id": 105,
+      "id": 119,
       "name": "Snowy Owl",
       "rarity": "Cosmic",
       "biome": "Cherry Blossom",
@@ -1361,7 +1515,7 @@
       "slug": "snowy-owl"
     },
     {
-      "id": 106,
+      "id": 120,
       "name": "Shattered Ram",
       "rarity": "Cosmic",
       "biome": "Rift",
@@ -1372,7 +1526,7 @@
       "slug": "shattered-ram"
     },
     {
-      "id": 107,
+      "id": 121,
       "name": "Mantaris",
       "rarity": "Cosmic",
       "biome": "Titan Temple",
@@ -1383,7 +1537,7 @@
       "slug": "mantaris"
     },
     {
-      "id": 108,
+      "id": 122,
       "name": "Koi",
       "rarity": "Cosmic",
       "biome": "Cherry Blossom",
@@ -1394,7 +1548,7 @@
       "slug": "koi"
     },
     {
-      "id": 109,
+      "id": 123,
       "name": "Sacred Moth",
       "rarity": "Cosmic",
       "biome": "Angels & Demons",
@@ -1405,7 +1559,7 @@
       "slug": "sacred-moth"
     },
     {
-      "id": 110,
+      "id": 124,
       "name": "Imp",
       "rarity": "Cosmic",
       "biome": "Angels & Demons",
@@ -1416,7 +1570,7 @@
       "slug": "imp"
     },
     {
-      "id": 111,
+      "id": 125,
       "name": "Rhinotaur",
       "rarity": "Cosmic",
       "biome": "Titan Temple",
@@ -1427,7 +1581,7 @@
       "slug": "rhinotaur"
     },
     {
-      "id": 112,
+      "id": 126,
       "name": "Holy Peacock",
       "rarity": "Cosmic",
       "biome": "Angels & Demons",
@@ -1438,7 +1592,7 @@
       "slug": "holy-peacock"
     },
     {
-      "id": 113,
+      "id": 127,
       "name": "Demon Hound",
       "rarity": "Cosmic",
       "biome": "Angels & Demons",
@@ -1449,7 +1603,7 @@
       "slug": "demon-hound"
     },
     {
-      "id": 114,
+      "id": 128,
       "name": "Giant Sloth",
       "rarity": "Cosmic",
       "biome": "Skeletal Egg",
@@ -1460,7 +1614,7 @@
       "slug": "giant-sloth"
     },
     {
-      "id": 115,
+      "id": 129,
       "name": "Radcoon",
       "rarity": "Cosmic",
       "biome": "Biohazard Egg",
@@ -1471,7 +1625,7 @@
       "slug": "radcoon"
     },
     {
-      "id": 116,
+      "id": 130,
       "name": "Toucax",
       "rarity": "Cosmic",
       "biome": "Biohazard Egg",
@@ -1482,7 +1636,7 @@
       "slug": "toucax"
     },
     {
-      "id": 117,
+      "id": 131,
       "name": "Stacked Turtle",
       "rarity": "Cosmic",
       "biome": "Experimental Egg",
@@ -1493,7 +1647,7 @@
       "slug": "stacked-turtle"
     },
     {
-      "id": 118,
+      "id": 132,
       "name": "Three Headed Chicken",
       "rarity": "Cosmic",
       "biome": "Experimental Egg",
@@ -1504,7 +1658,7 @@
       "slug": "three-headed-chicken"
     },
     {
-      "id": 119,
+      "id": 133,
       "name": "Spiderpig",
       "rarity": "Cosmic",
       "biome": "Unstable Egg",
@@ -1515,7 +1669,7 @@
       "slug": "spiderpig"
     },
     {
-      "id": 120,
+      "id": 134,
       "name": "Uncoiled Armadillo",
       "rarity": "Cosmic",
       "biome": "Event",
@@ -1526,18 +1680,18 @@
       "slug": "uncoiled-armadillo"
     },
     {
-      "id": 121,
+      "id": 135,
       "name": "Astral Jackalope",
       "rarity": "Cosmic",
       "biome": "Enchanted Forest",
-      "image_file": "AstralJackalope.png",
-      "image_url": "",
+      "image_file": "AstralJackalope.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/7/76/AstralJackalope.webp/revision/latest/scale-to-width-down/220?cb=20261023121752",
       "income_str": "$30M/s",
       "baseIncome": 30000000.0,
       "slug": "astral-jackalope"
     },
     {
-      "id": 122,
+      "id": 136,
       "name": "Spirit Panda",
       "rarity": "Cosmic",
       "biome": "Enchanted Forest",
@@ -1548,95 +1702,194 @@
       "slug": "spirit-panda"
     },
     {
-      "id": 123,
+      "id": 137,
       "name": "Scarecrow",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Scarecrow.png",
-      "image_url": "",
+      "image_file": "Scarecrow.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/e/ed/Scarecrow.webp/revision/latest/scale-to-width-down/220?cb=20261022061712",
       "income_str": "$3M/s",
       "baseIncome": 3000000.0,
       "slug": "scarecrow"
     },
     {
-      "id": 124,
+      "id": 138,
       "name": "Spirit Knight",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Spirit Knight.png",
-      "image_url": "",
+      "image_file": "Spirit Knight.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/92/Spirit_Knight.webp/revision/latest/scale-to-width-down/220?cb=20261022062211",
       "income_str": "$3M/s",
       "baseIncome": 3000000.0,
       "slug": "spirit-knight"
     },
     {
-      "id": 125,
+      "id": 139,
       "name": "Tombstone Bear",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Tombstone Bear.png",
-      "image_url": "",
+      "image_file": "Tombstone Bear.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c5/Tombstone_Bear.webp/revision/latest/scale-to-width-down/220?cb=20261022062441",
       "income_str": "$6M/s",
       "baseIncome": 6000000.0,
       "slug": "tombstone-bear"
     },
     {
-      "id": 126,
+      "id": 140,
       "name": "Patchwork Imp",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Patchwork Imp.png",
-      "image_url": "",
+      "image_file": "Patchwork Imp.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/b/b0/Patchwork_Imp.webp/revision/latest/scale-to-width-down/220?cb=20261022061249",
       "income_str": "$20M/s",
       "baseIncome": 20000000.0,
       "slug": "patchwork-imp"
     },
     {
-      "id": 127,
+      "id": 141,
       "name": "Haunted Scorpio",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Haunted Scorpio.png",
-      "image_url": "",
+      "image_file": "Haunted Scorpio.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/5/56/Haunted_Scorpio.webp/revision/latest/scale-to-width-down/220?cb=20261022060311",
       "income_str": "$30M/s",
       "baseIncome": 30000000.0,
       "slug": "haunted-scorpio"
     },
     {
-      "id": 128,
+      "id": 142,
       "name": "Hexed Pumpkin",
       "rarity": "Cosmic",
       "biome": "Halloween Dimension",
-      "image_file": "Hexed Pumpkin.png",
-      "image_url": "",
+      "image_file": "Hexed Pumpkin.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/6/61/Hexed_Pumpkin.webp/revision/latest?cb=20261022060409",
       "income_str": "$150M/s",
       "baseIncome": 150000000.0,
       "slug": "hexed-pumpkin"
     },
     {
-      "id": 129,
+      "id": 143,
       "name": "Race Bird",
       "rarity": "Cosmic",
       "biome": "Unknown",
-      "image_file": "Race Bird.png",
-      "image_url": "",
+      "image_file": "Race Bird.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/3f/Race_Bird.webp/revision/latest/scale-to-width-down/220?cb=20261017111620",
       "income_str": "$16M/s",
       "baseIncome": 16000000.0,
       "slug": "race-bird"
     },
     {
-      "id": 130,
+      "id": 144,
       "name": "Phantom Banshee",
       "rarity": "Cosmic",
       "biome": "Unknown",
-      "image_file": "Phantom Banshee.png",
-      "image_url": "",
+      "image_file": "Phantom Banshee.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/f/ff/Phantom_Banshee.webp/revision/latest/scale-to-width-down/220?cb=20261124072630",
       "income_str": "$20M/s",
       "baseIncome": 20000000.0,
       "slug": "phantom-banshee"
     },
     {
-      "id": 131,
+      "id": 145,
+      "name": "Stormbreaker Rhino",
+      "rarity": "Cosmic",
+      "biome": "Stormlands",
+      "image_file": "Stormbreaker Rhino.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/f/f3/Stormbreaker_Rhino.webp/revision/latest/scale-to-width-down/220?cb=20261124065233",
+      "income_str": "$1.7M/s",
+      "baseIncome": 1700000.0,
+      "slug": "stormbreaker-rhino"
+    },
+    {
+      "id": 146,
+      "name": "Thundercrab",
+      "rarity": "Cosmic",
+      "biome": "Stormlands",
+      "image_file": "Thundercrab.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/2/2e/Thundercrab.webp/revision/latest/scale-to-width-down/220?cb=20261124065326",
+      "income_str": "$1.9M/s",
+      "baseIncome": 1900000.0,
+      "slug": "thundercrab"
+    },
+    {
+      "id": 147,
+      "name": "Glacier Walrus",
+      "rarity": "Cosmic",
+      "biome": "Tundra",
+      "image_file": "Glacier Walrus.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/a/a4/Glacier_Walrus.webp/revision/latest/scale-to-width-down/220?cb=20261129091430",
+      "income_str": "$60M/s",
+      "baseIncome": 60000000.0,
+      "slug": "glacier-walrus"
+    },
+    {
+      "id": 148,
+      "name": "Glacier Elk",
+      "rarity": "Cosmic",
+      "biome": "Tundra",
+      "image_file": "Glacier Elk.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/10/Glacier_Elk.webp/revision/latest/scale-to-width-down/220?cb=20261129091409",
+      "income_str": "$175M/s",
+      "baseIncome": 175000000.0,
+      "slug": "glacier-elk"
+    },
+    {
+      "id": 149,
+      "name": "Cloudcurler",
+      "rarity": "Cosmic",
+      "biome": "Stormy Egg",
+      "image_file": "Cloudcurler.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/b/b7/Cloudcurler.webp/revision/latest?cb=20261124071803",
+      "income_str": "$6M/s",
+      "baseIncome": 6000000.0,
+      "slug": "cloudcurler"
+    },
+    {
+      "id": 150,
+      "name": "Flarefish",
+      "rarity": "Cosmic",
+      "biome": "Alien Planet",
+      "image_file": "Flarefish.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/1c/Flarefish.webp/revision/latest/scale-to-width-down/220?cb=20261113131548",
+      "income_str": "$300M/s",
+      "baseIncome": 300000000.0,
+      "slug": "flarefish"
+    },
+    {
+      "id": 151,
+      "name": "Glacigon",
+      "rarity": "Cosmic",
+      "biome": "Alien Planet",
+      "image_file": "Glacigon.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/6/61/Glacigon.webp/revision/latest/scale-to-width-down/220?cb=20261113130923",
+      "income_str": "$50M/s",
+      "baseIncome": 50000000.0,
+      "slug": "glacigon"
+    },
+    {
+      "id": 152,
+      "name": "Jellynova",
+      "rarity": "Cosmic",
+      "biome": "Alien Planet",
+      "image_file": "Jellynova.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/99/Jellynova.webp/revision/latest/scale-to-width-down/220?cb=20261113131529",
+      "income_str": "$100M/s",
+      "baseIncome": 100000000.0,
+      "slug": "jellynova"
+    },
+    {
+      "id": 153,
+      "name": "Redmaw",
+      "rarity": "Cosmic",
+      "biome": "Alien Planet",
+      "image_file": "Redmaw.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/5/56/Redmaw.webp/revision/latest/scale-to-width-down/220?cb=20261113131221",
+      "income_str": "$140M/s",
+      "baseIncome": 140000000.0,
+      "slug": "redmaw"
+    },
+    {
+      "id": 154,
       "name": "67",
       "rarity": "Secret",
       "biome": "Event",
@@ -1647,7 +1900,7 @@
       "slug": "67"
     },
     {
-      "id": 132,
+      "id": 155,
       "name": "King Snake",
       "rarity": "Secret",
       "biome": "Jungle",
@@ -1658,7 +1911,7 @@
       "slug": "king-snake"
     },
     {
-      "id": 133,
+      "id": 156,
       "name": "Yeti",
       "rarity": "Secret",
       "biome": "Snow",
@@ -1669,7 +1922,7 @@
       "slug": "yeti"
     },
     {
-      "id": 134,
+      "id": 157,
       "name": "Cerberus",
       "rarity": "Secret",
       "biome": "Volcano",
@@ -1680,7 +1933,7 @@
       "slug": "cerberus"
     },
     {
-      "id": 135,
+      "id": 158,
       "name": "Ring Guard",
       "rarity": "Secret",
       "biome": ".",
@@ -1691,7 +1944,7 @@
       "slug": "ring-guard"
     },
     {
-      "id": 136,
+      "id": 159,
       "name": "Wendigo",
       "rarity": "Secret",
       "biome": "Rift",
@@ -1702,7 +1955,7 @@
       "slug": "wendigo"
     },
     {
-      "id": 137,
+      "id": 160,
       "name": "Kraken",
       "rarity": "Secret",
       "biome": "Abyss Ocean",
@@ -1713,7 +1966,7 @@
       "slug": "kraken"
     },
     {
-      "id": 138,
+      "id": 161,
       "name": "T-Rex",
       "rarity": "Secret",
       "biome": "Prehistoric",
@@ -1724,7 +1977,7 @@
       "slug": "t-rex"
     },
     {
-      "id": 139,
+      "id": 162,
       "name": "Tralaledon",
       "rarity": "Secret",
       "biome": "Prehistoric",
@@ -1735,7 +1988,7 @@
       "slug": "tralaledon"
     },
     {
-      "id": 140,
+      "id": 163,
       "name": "Cosmic Skeleton Boss",
       "rarity": "Secret",
       "biome": "Cosmic",
@@ -1746,7 +1999,7 @@
       "slug": "cosmic-skeleton-boss"
     },
     {
-      "id": 141,
+      "id": 164,
       "name": "Mawbreaker",
       "rarity": "Secret",
       "biome": "Rift",
@@ -1757,7 +2010,7 @@
       "slug": "mawbreaker"
     },
     {
-      "id": 142,
+      "id": 165,
       "name": "Cosmic Dragon",
       "rarity": "Secret",
       "biome": "Cosmic",
@@ -1768,7 +2021,7 @@
       "slug": "cosmic-dragon"
     },
     {
-      "id": 143,
+      "id": 166,
       "name": "Stag",
       "rarity": "Secret",
       "biome": "Cherry Blossom",
@@ -1779,7 +2032,7 @@
       "slug": "stag"
     },
     {
-      "id": 144,
+      "id": 167,
       "name": "Shardwing",
       "rarity": "Secret",
       "biome": "Rift",
@@ -1790,7 +2043,7 @@
       "slug": "shardwing"
     },
     {
-      "id": 145,
+      "id": 168,
       "name": "Mutant Shark",
       "rarity": "Secret",
       "biome": "Titan Temple",
@@ -1801,7 +2054,7 @@
       "slug": "mutant-shark"
     },
     {
-      "id": 146,
+      "id": 169,
       "name": "Experiment 001",
       "rarity": "Secret",
       "biome": "Event",
@@ -1812,7 +2065,7 @@
       "slug": "experiment-001"
     },
     {
-      "id": 147,
+      "id": 170,
       "name": "Dunkleosteus",
       "rarity": "Secret",
       "biome": "Skeletal Egg",
@@ -1823,7 +2076,7 @@
       "slug": "dunkleosteus"
     },
     {
-      "id": 148,
+      "id": 171,
       "name": "Electric Eel",
       "rarity": "Secret",
       "biome": "Luminous Egg",
@@ -1834,7 +2087,7 @@
       "slug": "electric-eel"
     },
     {
-      "id": 149,
+      "id": 172,
       "name": "Pure Jellyfish",
       "rarity": "Secret",
       "biome": "Angels & Demons",
@@ -1845,7 +2098,7 @@
       "slug": "pure-jellyfish"
     },
     {
-      "id": 150,
+      "id": 173,
       "name": "Gargoyle",
       "rarity": "Secret",
       "biome": "Angels & Demons",
@@ -1856,7 +2109,7 @@
       "slug": "gargoyle"
     },
     {
-      "id": 151,
+      "id": 174,
       "name": "Centaur",
       "rarity": "Secret",
       "biome": "Angels & Demons",
@@ -1867,7 +2120,7 @@
       "slug": "centaur"
     },
     {
-      "id": 152,
+      "id": 175,
       "name": "RazorFang",
       "rarity": "Secret",
       "biome": "Angels & Demons",
@@ -1878,7 +2131,7 @@
       "slug": "razorfang"
     },
     {
-      "id": 153,
+      "id": 176,
       "name": "Luminous Spike",
       "rarity": "Secret",
       "biome": "Luminous Reroll Egg",
@@ -1889,7 +2142,7 @@
       "slug": "luminous-spike"
     },
     {
-      "id": 154,
+      "id": 177,
       "name": "Luminous Spirit Manta",
       "rarity": "Secret",
       "biome": "Luminous Reroll Egg",
@@ -1900,7 +2153,7 @@
       "slug": "luminous-spirit-manta"
     },
     {
-      "id": 155,
+      "id": 178,
       "name": "Luminous Abyss Shark",
       "rarity": "Secret",
       "biome": "Luminous Reroll Egg",
@@ -1911,7 +2164,7 @@
       "slug": "luminous-abyss-shark"
     },
     {
-      "id": 156,
+      "id": 179,
       "name": "Ringlord",
       "rarity": "Secret",
       "biome": ".",
@@ -1922,7 +2175,7 @@
       "slug": "ringlord"
     },
     {
-      "id": 157,
+      "id": 180,
       "name": "Abyss Overlord",
       "rarity": "Secret",
       "biome": "Rift",
@@ -1933,7 +2186,7 @@
       "slug": "abyss-overlord"
     },
     {
-      "id": 158,
+      "id": 181,
       "name": "Skeletal Glyptodon",
       "rarity": "Secret",
       "biome": "Skeletal Egg",
@@ -1944,7 +2197,7 @@
       "slug": "skeletal-glyptodon"
     },
     {
-      "id": 159,
+      "id": 182,
       "name": "Skeletal Terrorbird",
       "rarity": "Secret",
       "biome": "Skeletal Egg",
@@ -1955,7 +2208,7 @@
       "slug": "skeletal-terrorbird"
     },
     {
-      "id": 160,
+      "id": 183,
       "name": "Skeletal Giant Sloth",
       "rarity": "Secret",
       "biome": "Skeletal Egg",
@@ -1966,7 +2219,7 @@
       "slug": "skeletal-giant-sloth"
     },
     {
-      "id": 161,
+      "id": 184,
       "name": "Nuceodile",
       "rarity": "Secret",
       "biome": "Biohazard Egg",
@@ -1977,7 +2230,7 @@
       "slug": "nuceodile"
     },
     {
-      "id": 162,
+      "id": 185,
       "name": "Eyeball Crab",
       "rarity": "Secret",
       "biome": "Experimental Egg",
@@ -1988,7 +2241,7 @@
       "slug": "eyeball-crab"
     },
     {
-      "id": 163,
+      "id": 186,
       "name": "Sharkodile",
       "rarity": "Secret",
       "biome": "Unstable Egg",
@@ -1999,7 +2252,7 @@
       "slug": "sharkodile"
     },
     {
-      "id": 164,
+      "id": 187,
       "name": "Toxic Hedgehog",
       "rarity": "Secret",
       "biome": "Event",
@@ -2010,7 +2263,7 @@
       "slug": "toxic-hedgehog"
     },
     {
-      "id": 165,
+      "id": 188,
       "name": "Mecha Chompa",
       "rarity": "Secret",
       "biome": "Event",
@@ -2021,73 +2274,73 @@
       "slug": "mecha-chompa"
     },
     {
-      "id": 166,
+      "id": 189,
       "name": "Starry Fox",
       "rarity": "Secret",
       "biome": "Enchanted Forest",
-      "image_file": "Starry Fox.png",
-      "image_url": "",
+      "image_file": "Starry Fox.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/2/2c/Starry_Fox.webp/revision/latest/scale-to-width-down/220?cb=20261126094629",
       "income_str": "$750M/s",
       "baseIncome": 750000000.0,
       "slug": "starry-fox"
     },
     {
-      "id": 167,
+      "id": 190,
       "name": "Graveyard Brute",
       "rarity": "Secret",
       "biome": "Halloween Dimension",
-      "image_file": "Graveyard Brute.png",
-      "image_url": "",
+      "image_file": "Graveyard Brute.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/3a/Graveyard_Brute.webp/revision/latest/scale-to-width-down/220?cb=20261022060214",
       "income_str": "$75M/s",
       "baseIncome": 75000000.0,
       "slug": "graveyard-brute"
     },
     {
-      "id": 168,
+      "id": 191,
       "name": "Pumpkin Golem",
       "rarity": "Secret",
       "biome": "Halloween Dimension",
-      "image_file": "Pumpkin Golem.png",
-      "image_url": "",
+      "image_file": "Pumpkin Golem.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/a/ab/Pumpkin_Golem.webp/revision/latest/scale-to-width-down/220?cb=20261022061557",
       "income_str": "$350M/s",
       "baseIncome": 350000000.0,
       "slug": "pumpkin-golem"
     },
     {
-      "id": 169,
+      "id": 192,
       "name": "Grave Cerberus",
       "rarity": "Secret",
       "biome": "Halloween Dimension",
-      "image_file": "Grave Cerberus.png",
-      "image_url": "",
+      "image_file": "Grave Cerberus.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/7/7d/Grave_Cerberus.webp/revision/latest/scale-to-width-down/220?cb=20261022060111",
       "income_str": "$450M/s",
       "baseIncome": 450000000.0,
       "slug": "grave-cerberus"
     },
     {
-      "id": 170,
+      "id": 193,
       "name": "BloodBloom",
       "rarity": "Secret",
       "biome": "Halloween Dimension",
-      "image_file": "BloodBloom.png",
-      "image_url": "",
+      "image_file": "BloodBloom.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/12/BloodBloom.webp/revision/latest/scale-to-width-down/220?cb=20261022055433",
       "income_str": "$450M/s",
       "baseIncome": 450000000.0,
       "slug": "bloodbloom"
     },
     {
-      "id": 171,
+      "id": 194,
       "name": "Werewolf",
       "rarity": "Secret",
       "biome": "Halloween Dimension",
-      "image_file": "Werewolf.png",
-      "image_url": "",
+      "image_file": "Werewolf.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/2/2b/Werewolf.webp/revision/latest/scale-to-width-down/220?cb=20261022062821",
       "income_str": "$1.3B/s",
       "baseIncome": 1300000000.0,
       "slug": "werewolf"
     },
     {
-      "id": 172,
+      "id": 195,
       "name": "Zombified Pumpkin Fiend",
       "rarity": "Secret",
       "biome": "Zombified Halloween Egg",
@@ -2098,7 +2351,7 @@
       "slug": "zombified-pumpkin-fiend"
     },
     {
-      "id": 173,
+      "id": 196,
       "name": "Zombified Night Fang",
       "rarity": "Secret",
       "biome": "Zombified Halloween Egg",
@@ -2109,7 +2362,7 @@
       "slug": "zombified-night-fang"
     },
     {
-      "id": 174,
+      "id": 197,
       "name": "Zombified Tombstone Bear",
       "rarity": "Secret",
       "biome": "Zombified Halloween Egg",
@@ -2120,18 +2373,18 @@
       "slug": "zombified-tombstone-bear"
     },
     {
-      "id": 175,
+      "id": 198,
       "name": "Amethyst Runebear",
       "rarity": "Secret",
       "biome": "Unknown",
-      "image_file": "Amethyst Runebear.png",
-      "image_url": "",
+      "image_file": "Amethyst Runebear.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/5/5d/Amethyst_Runebear.webp/revision/latest/scale-to-width-down/220?cb=20261017110248",
       "income_str": "$1.95M/s",
       "baseIncome": 1950000.0,
       "slug": "amethyst-runebear"
     },
     {
-      "id": 176,
+      "id": 199,
       "name": "Midnight Mimic",
       "rarity": "Secret",
       "biome": "Unknown",
@@ -2142,7 +2395,7 @@
       "slug": "midnight-mimic"
     },
     {
-      "id": 177,
+      "id": 200,
       "name": "Ostrich",
       "rarity": "Secret",
       "biome": "Unknown",
@@ -2153,40 +2406,128 @@
       "slug": "ostrich"
     },
     {
-      "id": 178,
+      "id": 201,
       "name": "Jitterbug",
       "rarity": "Secret",
       "biome": "Unknown",
-      "image_file": "Jitterbug.png",
-      "image_url": "",
+      "image_file": "Jitterbug.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/43/Jitterbug.webp/revision/latest/scale-to-width-down/220?cb=20261017110944",
       "income_str": "$155M/s",
       "baseIncome": 155000000.0,
       "slug": "jitterbug"
     },
     {
-      "id": 179,
+      "id": 202,
       "name": "Race Cheetah",
       "rarity": "Secret",
       "biome": "Unknown",
-      "image_file": "Race Cheetah.png",
-      "image_url": "",
+      "image_file": "Race Cheetah.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/b/bd/Race_Cheetah.webp/revision/latest/scale-to-width-down/220?cb=20261017111827",
       "income_str": "$250M/s",
       "baseIncome": 250000000.0,
       "slug": "race-cheetah"
     },
     {
-      "id": 180,
+      "id": 203,
       "name": "Vespera",
       "rarity": "Secret",
       "biome": "Unknown",
-      "image_file": "Vespera.png",
-      "image_url": "",
+      "image_file": "Vespera.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/b/b6/Vespera.webp/revision/latest/scale-to-width-down/220?cb=20261124083832",
       "income_str": "$300M/s",
       "baseIncome": 300000000.0,
       "slug": "vespera"
     },
     {
-      "id": 181,
+      "id": 204,
+      "name": "Stormclaw Wolf",
+      "rarity": "Secret",
+      "biome": "Stormlands",
+      "image_file": "Stormclaw Wolf.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/9b/Stormclaw_Wolf.webp/revision/latest/scale-to-width-down/220?cb=20261124065411",
+      "income_str": "$36M/s",
+      "baseIncome": 36000000.0,
+      "slug": "stormclaw-wolf"
+    },
+    {
+      "id": 205,
+      "name": "Thundercoil",
+      "rarity": "Secret",
+      "biome": "Stormlands",
+      "image_file": "Thundercoil.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/41/Thundercoil.webp/revision/latest/scale-to-width-down/220?cb=20261124065442",
+      "income_str": "$42M/s",
+      "baseIncome": 42000000.0,
+      "slug": "thundercoil"
+    },
+    {
+      "id": 206,
+      "name": "Glacierhorn Rhino",
+      "rarity": "Secret",
+      "biome": "Tundra",
+      "image_file": "Glacierhorn Rhino.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/0c/Glacierhorn_Rhino.webp/revision/latest/scale-to-width-down/220?cb=20261129091343",
+      "income_str": "$2B/s",
+      "baseIncome": 2000000000.0,
+      "slug": "glacierhorn-rhino"
+    },
+    {
+      "id": 207,
+      "name": "Tideler",
+      "rarity": "Secret",
+      "biome": "Alien Planet",
+      "image_file": "Tideler.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d3/Tideler.webp/revision/latest/scale-to-width-down/220?cb=20261113131607",
+      "income_str": "$2.8B/s",
+      "baseIncome": 2800000000.0,
+      "slug": "tideler"
+    },
+    {
+      "id": 208,
+      "name": "Musical Ladybug",
+      "rarity": "Secret",
+      "biome": "Unknown",
+      "image_file": "Musical Ladybug.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/90/Musical_Ladybug.webp/revision/latest/scale-to-width-down/220?cb=20261124084551",
+      "income_str": "$0/s",
+      "baseIncome": 0.0,
+      "slug": "musical-ladybug"
+    },
+    {
+      "id": 209,
+      "name": "Aurora Stag",
+      "rarity": "Secret",
+      "biome": "Alien Planet",
+      "image_file": "Aurora Stag.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/8/8f/Aurora_Stag.webp/revision/latest?cb=20261113131310",
+      "income_str": "$1.2B/s",
+      "baseIncome": 1200000000.0,
+      "slug": "aurora-stag"
+    },
+    {
+      "id": 210,
+      "name": "Cornuclaw",
+      "rarity": "Secret",
+      "biome": "Unknown",
+      "image_file": "Cornuclaw.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/e/e1/Cornuclaw.webp/revision/latest/scale-to-width-down/220?cb=20261124061118",
+      "income_str": "$800M/s",
+      "baseIncome": 800000000.0,
+      "slug": "cornuclaw"
+    },
+    {
+      "id": 211,
+      "name": "Stormflutter",
+      "rarity": "Secret",
+      "biome": "Stormy Egg",
+      "image_file": "Stormflutter.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/12/Stormflutter.webp/revision/latest?cb=20261124071834",
+      "income_str": "$700M/s",
+      "baseIncome": 700000000.0,
+      "slug": "stormflutter"
+    },
+    {
+      "id": 212,
       "name": "Ice Dragon",
       "rarity": "Eternal",
       "biome": "Snow",
@@ -2197,7 +2538,7 @@
       "slug": "ice-dragon"
     },
     {
-      "id": 182,
+      "id": 213,
       "name": "Phoenix",
       "rarity": "Eternal",
       "biome": "Volcano",
@@ -2208,7 +2549,7 @@
       "slug": "phoenix"
     },
     {
-      "id": 183,
+      "id": 214,
       "name": "Lava Dragon",
       "rarity": "Eternal",
       "biome": "Volcano",
@@ -2219,7 +2560,7 @@
       "slug": "lava-dragon"
     },
     {
-      "id": 184,
+      "id": 215,
       "name": "El Maja",
       "rarity": "Eternal",
       "biome": "Abyss Ocean",
@@ -2230,7 +2571,7 @@
       "slug": "el-maja"
     },
     {
-      "id": 185,
+      "id": 216,
       "name": "Mosasaurus",
       "rarity": "Eternal",
       "biome": "Prehistoric",
@@ -2241,7 +2582,7 @@
       "slug": "mosasaurus"
     },
     {
-      "id": 186,
+      "id": 217,
       "name": "Eternal Lunar Dragon",
       "rarity": "Eternal",
       "biome": "Cosmic",
@@ -2252,7 +2593,7 @@
       "slug": "eternal-lunar-dragon"
     },
     {
-      "id": 187,
+      "id": 218,
       "name": "World Eater",
       "rarity": "Eternal",
       "biome": "Rift",
@@ -2263,7 +2604,7 @@
       "slug": "world-eater"
     },
     {
-      "id": 188,
+      "id": 219,
       "name": "Oni Tiger",
       "rarity": "Eternal",
       "biome": "Cherry Blossom",
@@ -2274,7 +2615,7 @@
       "slug": "oni-tiger"
     },
     {
-      "id": 189,
+      "id": 220,
       "name": "Terra Snapper",
       "rarity": "Eternal",
       "biome": "Luminous Egg",
@@ -2285,7 +2626,7 @@
       "slug": "terra-snapper"
     },
     {
-      "id": 190,
+      "id": 221,
       "name": "Shattered Drake",
       "rarity": "Eternal",
       "biome": "Rift",
@@ -2296,7 +2637,7 @@
       "slug": "shattered-drake"
     },
     {
-      "id": 191,
+      "id": 222,
       "name": "Gorilla King",
       "rarity": "Eternal",
       "biome": "Titan Temple",
@@ -2307,7 +2648,7 @@
       "slug": "gorilla-king"
     },
     {
-      "id": 192,
+      "id": 223,
       "name": "Void Serpent",
       "rarity": "Eternal",
       "biome": "Rift",
@@ -2318,7 +2659,7 @@
       "slug": "void-serpent"
     },
     {
-      "id": 193,
+      "id": 224,
       "name": "Pegasus",
       "rarity": "Eternal",
       "biome": "Angels & Demons",
@@ -2329,7 +2670,7 @@
       "slug": "pegasus"
     },
     {
-      "id": 194,
+      "id": 225,
       "name": "Skeleton Horse",
       "rarity": "Eternal",
       "biome": "Angels & Demons",
@@ -2340,7 +2681,7 @@
       "slug": "skeleton-horse"
     },
     {
-      "id": 195,
+      "id": 226,
       "name": "Luminous Electric Eel",
       "rarity": "Eternal",
       "biome": "Luminous Reroll Egg",
@@ -2351,7 +2692,7 @@
       "slug": "luminous-electric-eel"
     },
     {
-      "id": 196,
+      "id": 227,
       "name": "Equinox",
       "rarity": "Eternal",
       "biome": "Angels & Demons",
@@ -2362,7 +2703,7 @@
       "slug": "equinox"
     },
     {
-      "id": 197,
+      "id": 228,
       "name": "Luminous Terra Snapper",
       "rarity": "Eternal",
       "biome": "Luminous Reroll Egg",
@@ -2373,7 +2714,7 @@
       "slug": "luminous-terra-snapper"
     },
     {
-      "id": 198,
+      "id": 229,
       "name": "Gigantus",
       "rarity": "Eternal",
       "biome": "Skeletal Egg",
@@ -2384,7 +2725,7 @@
       "slug": "gigantus"
     },
     {
-      "id": 199,
+      "id": 230,
       "name": "Skeletal Dunkleosteus",
       "rarity": "Eternal",
       "biome": "Skeletal Egg",
@@ -2395,7 +2736,7 @@
       "slug": "skeletal-dunkleosteus"
     },
     {
-      "id": 200,
+      "id": 231,
       "name": "Skeletal Gigantus",
       "rarity": "Eternal",
       "biome": "Skeletal Egg",
@@ -2406,7 +2747,7 @@
       "slug": "skeletal-gigantus"
     },
     {
-      "id": 201,
+      "id": 232,
       "name": "Nuclear Mantis",
       "rarity": "Eternal",
       "biome": "Biohazard Egg",
@@ -2417,7 +2758,7 @@
       "slug": "nuclear-mantis"
     },
     {
-      "id": 202,
+      "id": 233,
       "name": "Dreadstinger",
       "rarity": "Eternal",
       "biome": "Experimental Egg",
@@ -2428,7 +2769,7 @@
       "slug": "dreadstinger"
     },
     {
-      "id": 203,
+      "id": 234,
       "name": "Rhinobear",
       "rarity": "Eternal",
       "biome": "Unstable Egg",
@@ -2439,7 +2780,7 @@
       "slug": "rhinobear"
     },
     {
-      "id": 204,
+      "id": 235,
       "name": "Pink Dragon Experiment 010",
       "rarity": "Eternal",
       "biome": "Event",
@@ -2450,73 +2791,73 @@
       "slug": "pink-dragon-experiment-010"
     },
     {
-      "id": 205,
+      "id": 236,
       "name": "Celestial Sunlion",
       "rarity": "Eternal",
       "biome": "Enchanted Forest",
-      "image_file": "Celestial Sunlion.png",
-      "image_url": "",
+      "image_file": "Celestial Sunlion.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/e/e4/Celestial_Sunlion.webp/revision/latest?cb=20261017110543",
       "income_str": "$2B/s",
       "baseIncome": 2000000000.0,
       "slug": "celestial-sunlion"
     },
     {
-      "id": 206,
+      "id": 237,
       "name": "Ghost Reaper",
       "rarity": "Eternal",
       "biome": "Halloween Dimension",
-      "image_file": "Ghost Reaper.png",
-      "image_url": "",
+      "image_file": "Ghost Reaper.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/df/Ghost_Reaper.webp/revision/latest/scale-to-width-down/220?cb=20261022060004",
       "income_str": "$300M/s",
       "baseIncome": 300000000.0,
       "slug": "ghost-reaper"
     },
     {
-      "id": 207,
+      "id": 238,
       "name": "Phantom Dragon",
       "rarity": "Eternal",
       "biome": "Halloween Dimension",
-      "image_file": "Phantom Dragon.png",
-      "image_url": "",
+      "image_file": "Phantom Dragon.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c9/Phantom_Dragon.webp/revision/latest/scale-to-width-down/220?cb=20261022061357",
       "income_str": "$1.5B/s",
       "baseIncome": 1500000000.0,
       "slug": "phantom-dragon"
     },
     {
-      "id": 208,
+      "id": 239,
       "name": "Shelltide Voyager",
       "rarity": "Eternal",
       "biome": "Halloween Dimension",
-      "image_file": "Shelltide Voyager.png",
-      "image_url": "",
+      "image_file": "Shelltide Voyager.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d5/Shelltide_Voyager.webp/revision/latest/scale-to-width-down/220?cb=20261022061823",
       "income_str": "$1.6B/s",
       "baseIncome": 1600000000.0,
       "slug": "shelltide-voyager"
     },
     {
-      "id": 209,
+      "id": 240,
       "name": "Soul Phantom",
       "rarity": "Eternal",
       "biome": "Halloween Dimension",
-      "image_file": "Soul Phantom.png",
-      "image_url": "",
+      "image_file": "Soul Phantom.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/46/Soul_Phantom.webp/revision/latest/scale-to-width-down/220?cb=20261022061927",
       "income_str": "$2.5B/s",
       "baseIncome": 2500000000.0,
       "slug": "soul-phantom"
     },
     {
-      "id": 210,
+      "id": 241,
       "name": "Gorillastein",
       "rarity": "Eternal",
       "biome": "Halloween Dimension",
-      "image_file": "Abomination Kong.png",
-      "image_url": "",
+      "image_file": "Abomination Kong.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d6/Abomination_Kong.webp/revision/latest/scale-to-width-down/220?cb=20261022055315",
       "income_str": "$3.5B/s",
       "baseIncome": 3500000000.0,
       "slug": "gorillastein"
     },
     {
-      "id": 211,
+      "id": 242,
       "name": "Zombified Grave Cerberus",
       "rarity": "Eternal",
       "biome": "Zombified Halloween Egg",
@@ -2527,7 +2868,7 @@
       "slug": "zombified-grave-cerberus"
     },
     {
-      "id": 212,
+      "id": 243,
       "name": "Zombified Phantom Dragon",
       "rarity": "Eternal",
       "biome": "Zombified Halloween Egg",
@@ -2538,40 +2879,95 @@
       "slug": "zombified-phantom-dragon"
     },
     {
-      "id": 213,
+      "id": 244,
       "name": "Ghost Fish",
       "rarity": "Eternal",
       "biome": "Unknown",
-      "image_file": "Ghost Fish.png",
-      "image_url": "",
+      "image_file": "Ghost Fish.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/3a/Ghost_Fish.webp/revision/latest/scale-to-width-down/220?cb=20261022055100",
       "income_str": "$1.5B/s",
       "baseIncome": 1500000000.0,
       "slug": "ghost-fish"
     },
     {
-      "id": 214,
+      "id": 245,
       "name": "Engine Snail",
       "rarity": "Eternal",
       "biome": "Unknown",
-      "image_file": "Engine Snail.png",
-      "image_url": "",
+      "image_file": "Engine Snail.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/41/Engine_Snail.webp/revision/latest/scale-to-width-down/220?cb=20261017110833",
       "income_str": "$3B/s",
       "baseIncome": 3000000000.0,
       "slug": "engine-snail"
     },
     {
-      "id": 215,
+      "id": 246,
       "name": "Pumpkin Brute",
       "rarity": "Eternal",
       "biome": "Unknown",
-      "image_file": "Pumpkin Brute.png",
-      "image_url": "",
+      "image_file": "Pumpkin Brute.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/33/Pumpkin_Brute.webp/revision/latest?cb=20261124072657",
       "income_str": "$3.5B/s",
       "baseIncome": 3500000000.0,
       "slug": "pumpkin-brute"
     },
     {
-      "id": 216,
+      "id": 247,
+      "name": "Tempest Bull",
+      "rarity": "Eternal",
+      "biome": "Stormlands",
+      "image_file": "Tempest Bull.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/b/b5/Tempest_Bull.webp/revision/latest/scale-to-width-down/220?cb=20261124065522",
+      "income_str": "$215M/s",
+      "baseIncome": 215000000.0,
+      "slug": "tempest-bull"
+    },
+    {
+      "id": 248,
+      "name": "Abyssjaw",
+      "rarity": "Eternal",
+      "biome": "Alien Planet",
+      "image_file": "Abyssjaw.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/9/9a/Abyssjaw.webp/revision/latest/scale-to-width-down/220?cb=20261113131631",
+      "income_str": "$5B/s",
+      "baseIncome": 5000000000.0,
+      "slug": "abyssjaw"
+    },
+    {
+      "id": 249,
+      "name": "Mapleleaf Moose",
+      "rarity": "Eternal",
+      "biome": "Unknown",
+      "image_file": "Mapleleaf Moose.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d3/Mapleleaf_Moose.webp/revision/latest/scale-to-width-down/220?cb=20261124061204",
+      "income_str": "$1.5B/s",
+      "baseIncome": 1500000000.0,
+      "slug": "mapleleaf-moose"
+    },
+    {
+      "id": 250,
+      "name": "Stormlord Titan",
+      "rarity": "Eternal",
+      "biome": "Stormy Egg",
+      "image_file": "Stormlord Titan.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/8/86/Stormlord_Titan.webp/revision/latest?cb=20261124071904",
+      "income_str": "$5B/s",
+      "baseIncome": 5000000000.0,
+      "slug": "stormlord-titan"
+    },
+    {
+      "id": 251,
+      "name": "Viridian Prowler",
+      "rarity": "Eternal",
+      "biome": "Alien Planet",
+      "image_file": "Viridian Prowler.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/2/2c/Viridian_Prowler.webp/revision/latest/scale-to-width-down/220?cb=20261113131336",
+      "income_str": "$3B/s",
+      "baseIncome": 3000000000.0,
+      "slug": "viridian-prowler"
+    },
+    {
+      "id": 252,
       "name": "Unicorn",
       "rarity": "Divine",
       "biome": "Cosmic",
@@ -2582,7 +2978,7 @@
       "slug": "unicorn"
     },
     {
-      "id": 217,
+      "id": 253,
       "name": "Kitsune",
       "rarity": "Divine",
       "biome": "Cherry Blossom",
@@ -2593,7 +2989,7 @@
       "slug": "kitsune"
     },
     {
-      "id": 218,
+      "id": 254,
       "name": "Cthulhu",
       "rarity": "Divine",
       "biome": "Luminous Egg",
@@ -2604,7 +3000,7 @@
       "slug": "cthulhu"
     },
     {
-      "id": 219,
+      "id": 255,
       "name": "Nightflame",
       "rarity": "Divine",
       "biome": "Titan Temple",
@@ -2615,7 +3011,7 @@
       "slug": "nightflame"
     },
     {
-      "id": 220,
+      "id": 256,
       "name": "Shattered Colossus",
       "rarity": "Divine",
       "biome": "Rift",
@@ -2626,7 +3022,7 @@
       "slug": "shattered-colossus"
     },
     {
-      "id": 221,
+      "id": 257,
       "name": "ArchAngel",
       "rarity": "Divine",
       "biome": "Angels & Demons",
@@ -2637,7 +3033,7 @@
       "slug": "archangel"
     },
     {
-      "id": 222,
+      "id": 258,
       "name": "World Burner",
       "rarity": "Divine",
       "biome": "Angels & Demons",
@@ -2648,7 +3044,7 @@
       "slug": "world-burner"
     },
     {
-      "id": 223,
+      "id": 259,
       "name": "Luminous Cthulhu",
       "rarity": "Divine",
       "biome": "Luminous Reroll Egg",
@@ -2659,7 +3055,7 @@
       "slug": "luminous-cthulhu"
     },
     {
-      "id": 224,
+      "id": 260,
       "name": "Aetheron",
       "rarity": "Divine",
       "biome": "Angels & Demons",
@@ -2670,7 +3066,7 @@
       "slug": "aetheron"
     },
     {
-      "id": 225,
+      "id": 261,
       "name": "Sabertooth",
       "rarity": "Divine",
       "biome": "Extinction Egg",
@@ -2681,7 +3077,7 @@
       "slug": "sabertooth"
     },
     {
-      "id": 226,
+      "id": 262,
       "name": "Skeletal Sabertooth",
       "rarity": "Divine",
       "biome": "Skeletal Egg",
@@ -2692,7 +3088,7 @@
       "slug": "skeletal-sabertooth"
     },
     {
-      "id": 227,
+      "id": 263,
       "name": "Octophant",
       "rarity": "Divine",
       "biome": "Unstable Egg",
@@ -2703,7 +3099,7 @@
       "slug": "octophant"
     },
     {
-      "id": 228,
+      "id": 264,
       "name": "Mecha Scrambler",
       "rarity": "Divine",
       "biome": "Event",
@@ -2714,51 +3110,51 @@
       "slug": "mecha-scrambler"
     },
     {
-      "id": 229,
+      "id": 265,
       "name": "Royal Skywhale",
       "rarity": "Divine",
       "biome": "Enchanted Forest",
-      "image_file": "Royal Skywhale.png",
-      "image_url": "",
+      "image_file": "Royal Skywhale.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/1/1a/Royal_Skywhale.webp/revision/latest?cb=20261017112145",
       "income_str": "$8B/s",
       "baseIncome": 8000000000.0,
       "slug": "royal-skywhale"
     },
     {
-      "id": 230,
+      "id": 266,
       "name": "Spirit World Guardian",
       "rarity": "Divine",
       "biome": "Enchanted Forest",
-      "image_file": "Spirit World Guardian.png",
-      "image_url": "",
+      "image_file": "Spirit World Guardian.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/f/fe/Spirit_World_Guardian.webp/revision/latest?cb=20261017112301",
       "income_str": "$15B/s",
       "baseIncome": 15000000000.0,
       "slug": "spirit-world-guardian"
     },
     {
-      "id": 231,
+      "id": 267,
       "name": "Bone Emperor",
       "rarity": "Divine",
       "biome": "Halloween Dimension",
-      "image_file": "Bone Emperor.png",
-      "image_url": "",
+      "image_file": "Bone Emperor.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/c/c6/Bone_Emperor.webp/revision/latest/scale-to-width-down/220?cb=20261022055544",
       "income_str": "$7.5B/s",
       "baseIncome": 7500000000.0,
       "slug": "bone-emperor"
     },
     {
-      "id": 232,
+      "id": 268,
       "name": "Voidseer Pumpkin",
       "rarity": "Divine",
       "biome": "Halloween Dimension",
-      "image_file": "Voidseer Pumpkin.png",
-      "image_url": "",
+      "image_file": "Voidseer Pumpkin.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/8/8e/Voidseer_Pumpkin.webp/revision/latest/scale-to-width-down/220?cb=20261022062705",
       "income_str": "$14B/s",
       "baseIncome": 14000000000.0,
       "slug": "voidseer-pumpkin"
     },
     {
-      "id": 233,
+      "id": 269,
       "name": "Zombified Bone Emperor",
       "rarity": "Divine",
       "biome": "Zombified Halloween Egg",
@@ -2769,29 +3165,106 @@
       "slug": "zombified-bone-emperor"
     },
     {
-      "id": 234,
+      "id": 270,
       "name": "Pumpkin King",
       "rarity": "Divine",
       "biome": "Unknown",
-      "image_file": "Pumpkin King.png",
-      "image_url": "",
+      "image_file": "Pumpkin King.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/3/38/Pumpkin_King.webp/revision/latest/scale-to-width-down/220?cb=20261124125452",
       "income_str": "$8.5B/s",
       "baseIncome": 8500000000.0,
       "slug": "pumpkin-king"
     },
     {
-      "id": 235,
+      "id": 271,
       "name": "Cursed Monarch",
       "rarity": "Divine",
       "biome": "Unknown",
-      "image_file": "Cursed Monarch.png",
-      "image_url": "",
+      "image_file": "Cursed Monarch.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/2/24/Cursed_Monarch.webp/revision/latest/scale-to-width-down/220?cb=20261114091426",
       "income_str": "$12.5B/s",
       "baseIncome": 12500000000.0,
       "slug": "cursed-monarch"
     },
     {
-      "id": 236,
+      "id": 272,
+      "name": "The Abominable",
+      "rarity": "Divine",
+      "biome": "Tundra",
+      "image_file": "The Abominable.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/8/8c/The_Abominable.webp/revision/latest/scale-to-width-down/220?cb=20261129091251",
+      "income_str": "$20B/s",
+      "baseIncome": 20000000000.0,
+      "slug": "the-abominable"
+    },
+    {
+      "id": 273,
+      "name": "Prismatic Behemoth",
+      "rarity": "Divine",
+      "biome": "Tundra",
+      "image_file": "Prismatic Behemoth.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d2/Prismatic_Behemoth.webp/revision/latest/scale-to-width-down/220?cb=20261129143147",
+      "income_str": "$40B/s",
+      "baseIncome": 40000000000.0,
+      "slug": "prismatic-behemoth"
+    },
+    {
+      "id": 274,
+      "name": "Obsidian Rex",
+      "rarity": "Divine",
+      "biome": "Alien Planet",
+      "image_file": "Obsidian Rex.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/e/e5/Obsidian_Rex.webp/revision/latest/scale-to-width-down/220?cb=20261113131354",
+      "income_str": "$12.5B/s",
+      "baseIncome": 12500000000.0,
+      "slug": "obsidian-rex"
+    },
+    {
+      "id": 275,
+      "name": "Prismare",
+      "rarity": "Divine",
+      "biome": "Alien Planet",
+      "image_file": "Prismare.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/4/44/Prismare.webp/revision/latest/scale-to-width-down/220?cb=20261113131646",
+      "income_str": "$20B/s",
+      "baseIncome": 20000000000.0,
+      "slug": "prismare"
+    },
+    {
+      "id": 276,
+      "name": "Xenorath",
+      "rarity": "Divine",
+      "biome": "Alien Planet",
+      "image_file": "Xenorath.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/d/d3/Xenorath.webp/revision/latest/scale-to-width-down/220?cb=20261113132529",
+      "income_str": "$25B/s",
+      "baseIncome": 25000000000.0,
+      "slug": "xenorath"
+    },
+    {
+      "id": 277,
+      "name": "Headless Horseman",
+      "rarity": "Divine",
+      "biome": "Unknown",
+      "image_file": "HorsemanHalloweenPet.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/0d/HorsemanHalloweenPet.webp/revision/latest/scale-to-width-down/220?cb=20261113202055",
+      "income_str": "$8.5B/s",
+      "baseIncome": 8500000000.0,
+      "slug": "headless-horseman"
+    },
+    {
+      "id": 278,
+      "name": "King Gobble",
+      "rarity": "Divine",
+      "biome": "Unknown",
+      "image_file": "King Gobble.webp",
+      "image_url": "https://static.wikia.nocookie.net/stealanegg/images/0/0c/King_Gobble.webp/revision/latest/scale-to-width-down/220?cb=20261124061247",
+      "income_str": "$13.5B/s",
+      "baseIncome": 13500000000.0,
+      "slug": "king-gobble"
+    },
+    {
+      "id": 279,
       "name": "Tung Tung Sahur",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2802,7 +3275,7 @@
       "slug": "tung-tung-sahur"
     },
     {
-      "id": 237,
+      "id": 280,
       "name": "Bananita Dolphinita",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2813,7 +3286,7 @@
       "slug": "bananita-dolphinita"
     },
     {
-      "id": 238,
+      "id": 281,
       "name": "Belula Beluga",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2824,7 +3297,7 @@
       "slug": "belula-beluga"
     },
     {
-      "id": 239,
+      "id": 282,
       "name": "Mangolini Parrochini",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2835,7 +3308,7 @@
       "slug": "mangolini-parrochini"
     },
     {
-      "id": 240,
+      "id": 283,
       "name": "Bomboclat Crocolat",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2846,7 +3319,7 @@
       "slug": "bomboclat-crocolat"
     },
     {
-      "id": 241,
+      "id": 284,
       "name": "Strawberry Elephant",
       "rarity": "Brainrot",
       "biome": "Brainrot Egg",
@@ -2857,7 +3330,7 @@
       "slug": "strawberry-elephant"
     },
     {
-      "id": 242,
+      "id": 285,
       "name": "Scorpio",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2868,7 +3341,7 @@
       "slug": "scorpio"
     },
     {
-      "id": 243,
+      "id": 286,
       "name": "Froggo",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2879,7 +3352,7 @@
       "slug": "froggo"
     },
     {
-      "id": 244,
+      "id": 287,
       "name": "Crawler",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2890,7 +3363,7 @@
       "slug": "crawler"
     },
     {
-      "id": 245,
+      "id": 288,
       "name": "Crocodon",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2901,7 +3374,7 @@
       "slug": "crocodon"
     },
     {
-      "id": 246,
+      "id": 289,
       "name": "Mecha Scorpio",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2912,7 +3385,7 @@
       "slug": "mecha-scorpio"
     },
     {
-      "id": 247,
+      "id": 290,
       "name": "Mecha Froggo",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2923,7 +3396,7 @@
       "slug": "mecha-froggo"
     },
     {
-      "id": 248,
+      "id": 291,
       "name": "Mecha Crawler",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2934,7 +3407,7 @@
       "slug": "mecha-crawler"
     },
     {
-      "id": 249,
+      "id": 292,
       "name": "Krakenoid",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2945,7 +3418,7 @@
       "slug": "krakenoid"
     },
     {
-      "id": 250,
+      "id": 293,
       "name": "Mecha Crocodon",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2956,7 +3429,7 @@
       "slug": "mecha-crocodon"
     },
     {
-      "id": 251,
+      "id": 294,
       "name": "Mecha Krakenoid",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2967,7 +3440,7 @@
       "slug": "mecha-krakenoid"
     },
     {
-      "id": 252,
+      "id": 295,
       "name": "Dreadscale",
       "rarity": "Monster",
       "biome": "Monster Egg",
@@ -2978,7 +3451,7 @@
       "slug": "dreadscale"
     },
     {
-      "id": 253,
+      "id": 296,
       "name": "Mecha Dreadscale",
       "rarity": "Monster",
       "biome": "Mecha Egg",
@@ -2989,7 +3462,7 @@
       "slug": "mecha-dreadscale"
     },
     {
-      "id": 254,
+      "id": 297,
       "name": "Baby Aurora Dragon",
       "rarity": "Event",
       "biome": "Event",
@@ -3000,7 +3473,7 @@
       "slug": "baby-aurora-dragon"
     },
     {
-      "id": 255,
+      "id": 298,
       "name": "Shadow Dragon",
       "rarity": "Event",
       "biome": "Event",
@@ -3011,7 +3484,7 @@
       "slug": "shadow-dragon"
     },
     {
-      "id": 256,
+      "id": 299,
       "name": "Scorched Dragon",
       "rarity": "Event",
       "biome": "Event",
@@ -3022,7 +3495,7 @@
       "slug": "scorched-dragon"
     },
     {
-      "id": 257,
+      "id": 300,
       "name": "Drilla",
       "rarity": "Event",
       "biome": "Event",
@@ -3033,7 +3506,7 @@
       "slug": "drilla"
     },
     {
-      "id": 258,
+      "id": 301,
       "name": "Void Dragon",
       "rarity": "Event",
       "biome": "Event",
@@ -3044,7 +3517,7 @@
       "slug": "void-dragon"
     },
     {
-      "id": 259,
+      "id": 302,
       "name": "Ember Dragon",
       "rarity": "Event",
       "biome": "Event",
@@ -3055,7 +3528,7 @@
       "slug": "ember-dragon"
     },
     {
-      "id": 260,
+      "id": 303,
       "name": "Archdemon Dragon",
       "rarity": "Event",
       "biome": "Event",
